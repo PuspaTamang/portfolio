@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puspa Nyasur | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header & Hero -->
+    <header>
+      <nav class="navbar">
+        <h2 class="logo">Puspa.</h2>
+        <button id="theme-toggle">🌙</button>
+      </nav>
+
+      <div class="hero">
+        <div class="profile-container">
+          <img src="profile.jpg" alt="Puspa Nyasur" class="profile-pic" />
+        </div>
+        <h1>Hi, I'm Puspa Nyasur</h1>
+        <h2><span id="typing"></span></h2>
+        <a href="cv.pdf" download class="btn">Download CV</a>
+      </div>
+    </header>
+
+    <!-- About Me -->
+    <section class="about">
+      <div class="about-box">
+        <h2>About Me</h2>
+        <p>
+          I am a motivated Frontend Developer who enjoys building responsive and interactive web applications.
+          Currently, I am learning React and Node.js to enhance my full-stack development skills.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills">
+      <h2>Technical Skills</h2>
+      <div class="skill-box">
+        <p>HTML / CSS / JavaScript</p>
+        <div class="bar"><div class="html"></div></div>
+
+        <p>React.js</p>
+        <div class="bar"><div class="react"></div></div>
+
+        <p>Node.js / Express</p>
+        <div class="bar"><div class="node"></div></div>
+
+        <p>MongoDB / MySQL</p>
+        <div class="bar"><div class="db"></div></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects-section">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Online Book Store</h3>
+          <p>HTML, CSS, JS, MySQL, PHP. Users can browse and purchase books. Admin manages book details.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Cosmetic Store</h3>
+          <p>React.js project for online cosmetics shopping with cart and admin management.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Hotel Reservation System</h3>
+          <p>React.js, Tailwind CSS, Node.js project allowing hotel bookings with admin and owner management.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Personal portfolio website built with HTML, CSS, JavaScript, and responsive design.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Me -->
+    <section class="contact">
+      <div class="contact-box">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Your Name" /><br />
+          <input type="email" id="email" placeholder="Your Email" /><br />
+          <textarea id="message" placeholder="Your Message"></textarea><br />
+          <button type="submit" class="btn">Send Message</button><br />
+          <p id="formMessage"></p>
+        </form>
+        <p>📧 puspatamang596@gmail.com</p>
+        <p>📞 +977 98********</p>
+        <p>💻 <a href="https://github.com/PuspaTamang" target="_blank">GitHub</a></p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2026 Puspa Nyasur. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
